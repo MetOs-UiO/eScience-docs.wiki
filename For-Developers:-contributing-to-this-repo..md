@@ -1,0 +1,26 @@
+
+## The recommended workflow for development
+1. Fork the repository to your Github account and fetch upstream to receive the newest commits.
+2. Alternatively, you can just clone this repo if you are part of eScience2024 team
+3. Perform the development in a newly-created branch (other than `master`) in your repository. 
+4. Build the page in the command line to test the introduced modifications by following the instructions below.
+
+### Locally build this page 
+Before filling a pull-request you should check that the changes introduced by you still make the site build. Therefore, you should always [build and test locally](https://coderefinery.github.io/sphinx-lesson/contributing-to-a-lesson/#build-and-test-locally) before you ask for a pull request. 
+
+To automatically update the documentation locally during development: 
+```
+$[~/PROJECT_ROOT] sphinx-autobuild docs/ _build
+```
+
+## After you are done with your changes:
+
+1. Merge or rebase on `upstream/master` (`master` if  you work within this repo) and resolve conflicts.
+2. Check with `sphinx-autobuild` to see if the page builds and looks as intended.
+3. Create a pull request to the `master` branch. Give a short description of what you have added.
+
+The static webpage is hosted on Github and automatically built by pushing changes to the `master` branch. The built webpage is displayed when selecting the `gh-pages` branch. This process is automatic. A guide to the principles can be found [here](https://pythonrepo.com/repo/executablebooks-sphinx-autobuild-python-documentation). 
+
+### If you have any questions, look in the Issues (including closed), if you don't find an answer - create a new one.
+
+- [Credit and license](https://metos-uio.github.io/sphinx-docs-example/license/)
