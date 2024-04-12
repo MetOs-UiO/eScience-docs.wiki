@@ -1,9 +1,10 @@
 
 ## The recommended workflow for development
 1. Fork the repository to your Github account and fetch upstream to receive the newest commits.
-2. Alternatively, you can just clone this repo if you are part of eScience2024 team
+2. Alternatively, you should just clone this repo if you are part of the **eScience2024** team, this way the branches you create will get 
 3. Perform the development in a newly-created branch (other than `master`) in your repository. 
-4. Build the page in the command line to test the introduced modifications by following the instructions below.
+4. Note that since we are using `myst-parser` both `.rst` and `.md` can be used.
+5. Build the page in the command line to test the introduced modifications by following the instructions below.
 
 ### Locally build this page 
 Before filling a pull-request you should check that the changes introduced by you still make the site build. Therefore, you should always [build and test locally](https://coderefinery.github.io/sphinx-lesson/contributing-to-a-lesson/#build-and-test-locally) before you ask for a pull request. 
