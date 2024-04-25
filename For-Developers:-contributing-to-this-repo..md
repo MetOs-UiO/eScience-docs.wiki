@@ -32,3 +32,7 @@ The static webpage is hosted on Github and automatically built by pushing change
 2. Build locally.
 3. Add commits locally to fix things.
 4. Add comments  in the pull request.
+5. Merge the PR (if you have rights and are happy with the changes).
+
+The web-page will get updated in a few minutes through github actions.
+
