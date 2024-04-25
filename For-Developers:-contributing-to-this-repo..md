@@ -13,6 +13,7 @@ To automatically update the documentation locally during development:
 ```
 $[~/PROJECT_ROOT] sphinx-autobuild docs/ _build
 ```
+Using venv or conda is highly recommended. Also, when you are pulling from `master`, please don't forget to update your environment with `pip install -r requirements.txt` since those might have been changed since you last built the page locally.
 
 ## After you are done with your changes:
 
