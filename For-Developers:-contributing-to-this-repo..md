@@ -25,3 +25,10 @@ The static webpage is hosted on Github and automatically built by pushing change
 ### If you have any questions, look in the Issues (including closed), if you don't find an answer - create a new one.
 
 - [Credit and license](https://metos-uio.github.io/sphinx-docs-example/license/)
+
+
+## Reviewing PRs
+1. Checkout branch that is getting pulled.
+2. Build locally.
+3. Add commits locally to fix things.
+4. Add comments  in the pull request.
